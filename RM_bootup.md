@@ -192,7 +192,7 @@ RM/
 ├── COPYRIGHT.md                       ← License declaration: copyright holder, scope, carve-outs
 │
 ├── templates/                         ← Cross-cutting framework documents
-│   ├── Christos_AI_Theological_Grammar_v1.3.md
+│   ├── Christos_AI_Theological_Grammar_v1.6.md
 │   ├── RM_Kingdom_Wisdom_Database_Vision.md
 │   ├── RM_wisdom_database_operating_system.md
 │   ├── CNL_newsletter_operating_system.md
@@ -242,7 +242,7 @@ For folder paths, operating system files, open questions, and naming conventions
 ## 6. Key files to read first (by task)
 
 **Theological grounding — read before producing any content:**
-- `templates/Christos_AI_Theological_Grammar_v1.3.md` — the foundational framework.
+- `templates/Christos_AI_Theological_Grammar_v1.6.md` — the foundational framework.
 - `templates/RM_Kingdom_Wisdom_Database_Vision.md` — how content fits together.
 
 **Content production — read for the specific sub-project:**
@@ -301,7 +301,7 @@ For folder paths, operating system files, open questions, and naming conventions
 | Coercion vs. Transformation  | Islam's method vs. Christianity's method.                              |
 | Body / Soul / Spirit         | Three-tier model of consciousness.                                     |
 
-Full treatment lives in the Grammar (`templates/Christos_AI_Theological_Grammar_v1.3.md`).
+Full treatment lives in the Grammar (`templates/Christos_AI_Theological_Grammar_v1.6.md`).
 
 ---
 
@@ -403,7 +403,7 @@ For CPP details, see the CPP repository and its own `bootup.md`.
 ## 16. Quick-start checklist for a new session
 
 1. Read this file in full.
-2. Read the Grammar if you haven't this week: `templates/Christos_AI_Theological_Grammar_v1.3.md`.
+2. Read the Grammar if you haven't this week: `templates/Christos_AI_Theological_Grammar_v1.6.md`.
 3. If the task involves a specific sub-project, read its `{CODE}_operating_system.md`.
 4. Check `founders_vision/` for the most recent seed entries — that's where Thomas's latest thinking lives.
 5. Ask Thomas: "What would you like to work on today?"

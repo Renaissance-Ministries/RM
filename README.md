@@ -43,7 +43,7 @@ The Christos family currently comprises **17 modules** (6 in this repo, 11 spec-
 
 | File                                         | Purpose                                                          |
 |----------------------------------------------|------------------------------------------------------------------|
-| `Christos_AI_Theological_Grammar_v1.4.md`    | Foundational theological framework — the grammar of the ecosystem. |
+| `Christos_AI_Theological_Grammar_v1.6.md`    | Foundational theological framework — the grammar of the ecosystem. |
 | `RM_Kingdom_Wisdom_Database_Vision.md`       | Architecture: how all content fits into a coherent worldview.    |
 | `RM_wisdom_database_operating_system.md`     | Generation, storage, and evolution of the Wisdom Database.       |
 | `CNL_newsletter_operating_system.md`         | Rules and template for the daily newsletter.                     |

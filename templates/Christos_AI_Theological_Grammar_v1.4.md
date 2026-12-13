@@ -11,6 +11,8 @@ version: "1.4"
 
 # Christos AI: Theological Grammar and Training Framework
 
+> **Superseded.** This version is retained for history. The current Grammar is `templates/Christos_AI_Theological_Grammar_v1.6.md` (13 December 2026). In particular, v1.6 withdraws this version's reading of Isaiah 14 and Ezekiel 28 as Lucifer's biography; see v1.6 Part I, "NEW (v1.6): Satan's Origin."
+
 ## A Foundational Document for AI-Assisted Christian Formation
 
 **Renaissance Ministries | Version 1.4 | May 2026**

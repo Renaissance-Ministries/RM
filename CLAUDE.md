@@ -51,7 +51,7 @@ RM/
 │   ├── middleware/                      # errorHandler, rateLimiter
 │   └── db/                              # schema.sql, seed.sql
 ├── templates/                           # Shared framework and operating-system docs
-│   ├── Christos_AI_Theological_Grammar_v1.3.md
+│   ├── Christos_AI_Theological_Grammar_v1.6.md
 │   ├── RM_Kingdom_Wisdom_Database_Vision.md
 │   ├── RM_wisdom_database_operating_system.md
 │   └── CNL_newsletter_operating_system.md
@@ -131,7 +131,7 @@ When Thomas refers to a sub-project by its code, resolve to the directory above.
 
 **Content work (newsletters, articles, operating-system docs):**
 - The relevant sub-project's `{CODE}_operating_system.md` is the authoritative voice/scope guide for that sub-project. Read it before producing content for that sub-project.
-- `templates/RM_wisdom_database_operating_system.md` — the master framework doc describing the Founders Vision corpus that filters all RM content generation. Companion: `templates/RM_Kingdom_Wisdom_Database_Vision.md` (architecture) and `templates/Christos_AI_Theological_Grammar_v1.3.md` (theological grammar).
+- `templates/RM_wisdom_database_operating_system.md` — the master framework doc describing the Founders Vision corpus that filters all RM content generation. Companion: `templates/RM_Kingdom_Wisdom_Database_Vision.md` (architecture) and `templates/Christos_AI_Theological_Grammar_v1.6.md` (theological grammar).
 
 ---
 
